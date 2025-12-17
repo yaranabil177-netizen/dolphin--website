@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منصة الدلفين التعليمية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+  <div class="logo">🐬 منصة الدلفين</div>
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="stages.html">المراحل</a>
+    <a href="packages.html">الباقات</a>
+    <a href="parents.html">أولياء الأمور</a>
+    <a href="teachers.html">المدرسين</a>
+    <button class="login-btn" onclick="openLoginModal()">
+      👤 تسجيل الدخول
+    </button>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="floating-shapes">
+    <div class="shape shape1">⭐</div>
+    <div class="shape shape2">🎨</div>
+    <div class="shape shape3">🎯</div>
+    <div class="shape shape4">🚀</div>
+    <div class="shape shape5">🎪</div>
+    <div class="shape shape6">🎭</div>
+  </div>
+  <h1>🌟 تعليم بطريقة ممتعة لكل الأعمار 🌟</h1>
+  <p>من الروضة حتى المرحلة الثانوية – محتوى تعليمي متكامل</p>
+  <button class="hero-btn" onclick="openLoginModal()">🎓 ابدأ رحلتك التعليمية</button>
+  <div class="stats-container">
+    <div class="stat-box">
+      <div class="stat-number">5000+</div>
+      <div class="stat-label">طالب سعيد</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-number">200+</div>
+      <div class="stat-label">معلم متميز</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-number">150+</div>
+      <div class="stat-label">كورس تفاعلي</div>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="about-section">
+  <div class="container">
+    <h2>🐬 من نحن؟</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <p class="intro-text">منصة الدلفين التعليمية هي رائدة التعليم الإلكتروني في المملكة العربية السعودية</p>
+        <div class="about-details">
+          <div class="detail-item">
+            <span class="icon">📍</span>
+            <div>
+              <h4>المقر الرئيسي</h4>
+              <p>مكة المكرمة - المملكة العربية السعودية</p>
+            </div>
+          </div>
+          <div class="detail-item">
+            <span class="icon">📅</span>
+            <div>
+              <h4>تاريخ التأسيس</h4>
+              <p>منذ 3 سنوات (2022) ونحن نخدم أبناءنا الطلاب</p>
+            </div>
+          </div>
+          <div class="detail-item">
+            <span class="icon">🎯</span>
+            <div>
+              <h4>رؤيتنا</h4>
+              <p>نسعى لتوفير تعليم عالي الجودة يجمع بين المتعة والفائدة لجميع المراحل الدراسية</p>
+            </div>
+          </div>
+          <div class="detail-item">
+            <span class="icon">💡</span>
+            <div>
+              <h4>رسالتنا</h4>
+              <p>بناء جيل متعلم ومبدع من خلال محتوى تعليمي تفاعلي يناسب احتياجات كل طالب</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-image">
+        <div class="dolphin-animation">🐬</div>
+        <div class="bubble bubble1">💙</div>
+        <div class="bubble bubble2">📚</div>
+        <div class="bubble bubble3">✨</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Courses -->
+<section class="courses-section">
+  <h2>🎨 أشهر الكورسات لدينا</h2>
+  <div class="courses-cards">
+    <div class="course-card" onclick="openLoginModal()">
+      <div class="course-badge">جديد 🔥</div>
+      <!--
+, <img src="img1.jpg" alt="كو>
+      
+
+      <h3>الرياضيات للأطفال</h3>
+       <img src="img1.jpg" alt="كو>
+      <p>🎮 شرح ممتع وتدريبات تفاعلية مع ألعاب رياضية مسلية!</p>
+      <div class="course-info">
+        <span>⭐ 4.9</span>
+        <span>👥 1,200 طالب</span>
+
+      </div>
+      
+    </div>
+    !-->
+    <div class="course-card" onclick="openLoginModal()">
+      <div class="course-badge">الأكثر مبيعاً ⭐</div>
+      <img src="img2.jpg" alt="كورس 2">
+      <h3>اللغة العربية</h3>
+      <p>📝 قواعد ونصوص بأسلوب مميز مع قصص ممتعة!</p>
+      <div class="course-info">
+        <span>⭐ 5.0</span>
+        <span>👥 2,500 طالب</span>
+      </div>
+      <button>🚀 اشترك الآن</button>
+    </div>
+    <div class="course-card" onclick="openLoginModal()">
+      <div class="course-badge">تجارب عملية 🧪</div>
+      <img src="img3.jpg" alt="كورس 3">
+      <h3>العلوم للمرحلة المتوسطة</h3>
+      <p>🔬 تجارب تفاعلية وأفكار ممتعة واكتشافات رائعة!</p>
+      <div class="course-info">
+        <span>⭐ 4.8</span>
+        <span>👥 1,800 طالب</span>
+      </div>
+      <button>🚀 اشترك الآن</button>
+    </div>
+  </div>
+</section>
+
+<!-- Fun Activities Section -->
+<section class="activities-section">
+  <h2>🎪 أنشطة ممتعة للأطفال</h2>
+  <div class="activities-grid">
+    <div class="activity-card">
+      <div class="activity-icon">🎨</div>
+      <h3>الرسم والتلوين</h3>
+      <p>دروس فنية إبداعية</p>
+    </div>
+    <div class="activity-card">
+      <div class="activity-icon">🎵</div>
+      <h3>الأناشيد التعليمية</h3>
+      <p>تعلم بالموسيقى والغناء</p>
+    </div>
+    <div class="activity-card">
+      <div class="activity-icon">🎮</div>
+      <h3>الألعاب التعليمية</h3>
+      <p>ألعاب ذكية وممتعة</p>
+    </div>
+    <div class="activity-card">
+      <div class="activity-icon">🧩</div>
+      <h3>الألغاز والأحاجي</h3>
+      <p>تنمية التفكير المنطقي</p>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="why-us">
+  <h2>✨ ليه تختاري منصة الدلفين؟</h2>
+  <div class="features">
+    <div class="feature-box">
+      <div class="feature-icon">📚</div>
+      <h3>شرح مبسط</h3>
+      <p>محتوى مناسب لكل مرحلة مع فيديوهات تفاعلية ملونة</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">📊</div>
+      <h3>متابعة دورية</h3>
+      <p>تقارير مفصلة لولي الأمر بعد كل اختبار ودرس</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">💬</div>
+      <h3>دعم فني</h3>
+      <p>فريق متخصص جاهز لمساعدتك على مدار الساعة</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">🏆</div>
+      <h3>شهادات معتمدة</h3>
+      <p>شهادات إنجاز بعد كل كورس لتحفيز الطلاب</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">🎁</div>
+      <h3>مكافآت وجوائز</h3>
+      <p>نظام نقاط وجوائز للطلاب المتميزين</p>
+    </div>
+    <div class="feature-box">
+      <div class="feature-icon">📱</div>
+      <h3>متاح في أي وقت</h3>
+      <p>تعلم من أي مكان وفي أي وقت يناسبك</p>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials-section">
+  <h2>💬 ماذا يقول أولياء الأمور؟</h2>
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <p>"ابني أصبح يحب الرياضيات بفضل منصة الدلفين! الشرح ممتاز والأنشطة ممتعة جداً"</p>
+      <div class="testimonial-author">
+        <strong>أم عبدالله</strong>
+        <span>ولي أمر - الصف الرابع</span>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <p>"منصة رائعة! بنتي تتابع الدروس بشغف والمعلمين متميزين جداً"</p>
+      <div class="testimonial-author">
+        <strong>أبو سارة</strong>
+        <span>ولي أمر - الصف الثاني</span>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <p>"أفضل استثمار في تعليم أولادي! التقارير الدورية تساعدني في متابعة مستواهم"</p>
+      <div class="testimonial-author">
+        <strong>أم محمد</strong>
+        <span>ولي أمر - الصف السادس</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>🐬 منصة الدلفين التعليمية</h3>
+      <p>رائدة التعليم الإلكتروني في المملكة</p>
+      <p>📍 مكة المكرمة - المملكة العربية السعودية</p>
+    </div>
+    <div class="footer-section">
+      <h4>روابط سريعة</h4>
+      <a href="#">الرئيسية</a>
+      <a href="#">المراحل الدراسية</a>
+      <a href="#">الباقات</a>
+      <a href="#">من نحن</a>
+    </div>
+    <div class="footer-section">
+      <h4>تواصل معنا</h4>
+      <p>📧 info@dolphin-edu.com</p>
+      <p>📱 +966 50 123 4567</p>
+      <div class="social-links">
+        <a href="#">📘 فيسبوك</a>
+        <a href="#">📸 انستغرام</a>
+        <a href="#">🐦 تويتر</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 منصة الدلفين التعليمية - جميع الحقوق محفوظة</p>
+  </div>
+</footer>
+
+<!-- Login Modal -->
+<div class="modal-overlay" id="loginModal" onclick="closeModalOnOutsideClick(event)">
+  <div class="modal">
+    <button class="close-btn" onclick="closeLoginModal()">×</button>
+    <h2>🐬 تسجيل الدخول</h2>
+    <form onsubmit="handleLogin(event)">
+      <div class="form-group">
+        <label for="email">📧 البريد الإلكتروني</label>
+        <input type="email" id="email" placeholder="أدخل بريدك الإلكتروني" required>
+      </div>
+      <div class="form-group">
+        <label for="password">🔒 كلمة المرور</label>
+        <input type="password" id="password" placeholder="أدخل كلمة المرور" required>
+      </div>
+      <button type="submit" class="submit-btn">✨ دخول</button>
+      <div class="forgot-password">
+        <a href="#">نسيت كلمة المرور؟</a>
+      </div>
+      <div class="register-link">
+        <p>ليس لديك حساب؟ <a href="#">سجل الآن</a></p>
+      </div>
+    </form>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
